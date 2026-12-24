@@ -1,0 +1,8 @@
+node_modules/
+render/
+*.mp4
+*.wav
+*.h264
+*.mjpeg
+.DS_Store
+__pycache__/

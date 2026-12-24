@@ -1,0 +1,15 @@
+{
+  "name": "three-swords",
+  "version": "1.0.0",
+  "description": "A 29-second sword fight drawn live in three.js: models, fire, sky, water, camera and sound are all code",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "build": "node build.mjs",
+    "score": "node tools/wav.mjs render/mix.wav",
+    "film": "sh tools/render.sh"
+  },
+  "devDependencies": { "esbuild": "0.28.2" }
+}
